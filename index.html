@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="A modern coffee shop offering high-quality hot and cold coffee drinks, beverages, and special food combos. Your Daily Dose of Happiness.">
+  <title>BREW &amp; BEAN — Your Daily Dose of Happiness</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+  <!-- Pure CSS checkbox toggle controls the mobile navigation drawer -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu">
+
+  <header id="site-header" class="site-header is-ready">
+    <a href="index.html" class="brand-wordmark">Brew &amp; Bean</a>
+
+    <!-- data-* tracks active tab; aria-label aids screen readers -->
+    <nav class="nav-desktop" aria-label="Primary Navigation">
+      <a href="index.html" class="nav-script-link" data-nav="Home" data-active="true" aria-current="page">
+        <span>Home</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="about.html" class="nav-script-link" data-nav="About" data-active="false">
+        <span>About Us</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="menu.html" class="nav-script-link" data-nav="Menu" data-active="false">
+        <span>Menu</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="offers.html" class="nav-script-link" data-nav="Offers" data-active="false">
+        <span>Offers</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="contact.html" class="nav-script-link" data-nav="Contact" data-active="false">
+        <span>Contact</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+    </nav>
+
+    <label for="nav-toggle" id="mobile-toggle-btn" class="mobile-toggle-btn" aria-label="Toggle navigation menu">
+      <!-- Inline SVG icons scale cleanly without external image files -->
+      <svg id="icon-hamburger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="4" y1="6" x2="20" y2="6"></line>
+        <line x1="4" y1="12" x2="20" y2="12"></line>
+        <line x1="4" y1="18" x2="20" y2="18"></line>
+      </svg>
+      <svg id="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </label>
+  </header>
+
+  <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-script-link" data-nav="Home" data-active="true" aria-current="page">
+      <span>Home</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="about.html" class="nav-script-link" data-nav="About" data-active="false">
+      <span>About Us</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="menu.html" class="nav-script-link" data-nav="Menu" data-active="false">
+      <span>Menu</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="offers.html" class="nav-script-link" data-nav="Offers" data-active="false">
+      <span>Offers</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="contact.html" class="nav-script-link" data-nav="Contact" data-active="false">
+      <span>Contact</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+  </nav>
+
+  <main>
+    <section id="home-page" class="hero-section" aria-label="BREW &amp; BEAN Hero">
+      <img id="hero-bg-img" src="images/hero-bg.jpg"
+        alt="Artisanal breakfast pastries, dark coffee, fruit, and an open book arranged on a moody dark table at BREW &amp; BEAN"
+        loading="eager" decoding="sync" class="hero-bg-media is-ready">
+      <div id="hero-fallback-bg" class="hero-fallback-bg" aria-hidden="true"></div>
+
+      <div class="hero-scrim-base" aria-hidden="true"></div>
+      <div class="hero-scrim-side" aria-hidden="true"></div>
+      <div class="hero-scrim-top" aria-hidden="true"></div>
+
+      <div class="hero-foreground">
+        <!-- SVG textPath curves the slogan along a custom arc -->
+        <div class="hero-curved-slogan hero-anim is-ready" aria-hidden="true">
+          <svg viewBox="0 0 600 300">
+            <defs>
+              <path id="hero-plate-slogan-arc" d="M 62 224 Q 252 24 532 84" />
+            </defs>
+            <text fill="#FFFFFF" font-size="29" font-weight="400" letter-spacing="0.012em"
+              style="font-family: 'Poppins', sans-serif">
+              <textPath href="#hero-plate-slogan-arc" startOffset="4%">
+                Your Daily Dose of Happiness.
+              </textPath>
+            </text>
+          </svg>
+        </div>
+
+        <div class="hero-content-block">
+          <!-- Masked text lines rise upward via CSS keyframe animations -->
+          <h1 class="hero-headline">
+            <span class="hero-rise-mask">
+              <span class="hero-rise-item hero-rise-delay-1 hero-anim is-ready">Brew &amp; Bean</span>
+            </span>
+            <span class="hero-rise-mask">
+              <span class="hero-rise-item hero-rise-delay-2 hero-anim is-ready">Coffee House</span>
+            </span>
+          </h1>
+
+          <div class="hero-rise-mask hero-slogan-wrap">
+            <p class="hero-rise-item hero-rise-delay-3 hero-slogan-bar hero-anim is-ready">
+              Your Daily Dose of Happiness.
+            </p>
+          </div>
+
+          <div class="hero-cta-wrap hero-anim is-ready">
+            <!-- Animated pill button with light sheen and sliding arrows -->
+            <a href="menu.html" class="menu-cta-btn" data-menu-link>
+              <span class="menu-cta-sheen" aria-hidden="true"></span>
+              <span class="menu-cta-arrow-slot">
+                <svg class="menu-cta-arrow menu-cta-arrow-out" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 12h15" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+                <svg class="menu-cta-arrow menu-cta-arrow-in" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 12h15" />
+                  <path d="M13 6l6 6-6 6" />
+                </svg>
+              </span>
+              <span class="menu-cta-label">Explore Menu</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Check out today's special combos and everyday coffee perks at BREW &amp; BEAN.">
+  <title>Offers — BREW &amp; BEAN</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="is-menu-page is-offers-page">
+  <!-- Pure CSS checkbox toggle controls the mobile navigation drawer -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu">
+
+  <header id="site-header" class="site-header is-ready">
+    <a href="index.html" class="brand-wordmark">Brew &amp; Bean</a>
+
+    <nav class="nav-desktop" aria-label="Primary Navigation">
+      <a href="index.html" class="nav-script-link" data-nav="Home" data-active="false">
+        <span>Home</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="about.html" class="nav-script-link" data-nav="About" data-active="false">
+        <span>About Us</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="menu.html" class="nav-script-link" data-nav="Menu" data-active="false">
+        <span>Menu</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="offers.html" class="nav-script-link" data-nav="Offers" data-active="true" aria-current="page">
+        <span>Offers</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="contact.html" class="nav-script-link" data-nav="Contact" data-active="false">
+        <span>Contact</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+    </nav>
+
+    <label for="nav-toggle" id="mobile-toggle-btn" class="mobile-toggle-btn" aria-label="Toggle navigation menu">
+      <svg id="icon-hamburger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="4" y1="6" x2="20" y2="6"></line>
+        <line x1="4" y1="12" x2="20" y2="12"></line>
+        <line x1="4" y1="18" x2="20" y2="18"></line>
+      </svg>
+      <svg id="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </label>
+  </header>
+
+  <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-script-link" data-nav="Home" data-active="false">
+      <span>Home</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="about.html" class="nav-script-link" data-nav="About" data-active="false">
+      <span>About Us</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="menu.html" class="nav-script-link" data-nav="Menu" data-active="false">
+      <span>Menu</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="offers.html" class="nav-script-link" data-nav="Offers" data-active="true" aria-current="page">
+      <span>Offers</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="contact.html" class="nav-script-link" data-nav="Contact" data-active="false">
+      <span>Contact</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+  </nav>
+
+  <main>
+    <section id="offers-section" class="offers-section is-entered" aria-labelledby="offers-title">
+      <div class="offers-wrap offers-container">
+        <div class="menu-header">
+          <h1 id="offers-title" class="menu-title">
+            <span class="menu-title-drop menu-title-everyday">Today’s</span>
+            <span class="menu-title-drop menu-title-hits">Offers</span>
+          </h1>
+          <p class="menu-subtitle">Brew &amp; Bean · Limited-Time Deals</p>
+          <div class="menu-title-rule" aria-hidden="true"></div>
+        </div>
+
+        <!-- Featured weekly offer spans two responsive columns on desktop -->
+        <div id="offers-featured" class="offers-featured">
+          <div class="menu-card-stage offer-featured-stage">
+            <article class="offer-card offer-featured">
+              <div class="menu-card-photo-box offer-featured-photo">
+                <div class="menu-photo-reveal offer-photo-delay-0">
+                  <div class="menu-photo-scale offer-photo-delay-0">
+                    <img src="images/about-3.jpg"
+                      alt="A latte with leaf latte art and a golden croissant on a round wooden table in the morning sun"
+                      loading="eager" decoding="async" class="menu-card-image" style="object-position: center 68%">
+                  </div>
+                </div>
+                <div class="menu-card-photo-scrim" aria-hidden="true"></div>
+              </div>
+
+              <div class="offer-card-body offer-featured-body">
+                <header class="offer-featured-head offer-rise">
+                  <p class="offer-label">Offer of the Week</p>
+                  <h2 class="offer-featured-title">Morning Duo</h2>
+                </header>
+
+                <ul class="menu-items-list offer-includes">
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Brew Classic</span>
+                  </li>
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Cinna Roll</span>
+                  </li>
+                </ul>
+
+                <div class="offer-price-block offer-rise">
+                  <!-- Screen-reader-only spans announce old and discounted price context -->
+                  <p class="offer-price-row">
+                    <s class="offer-price-old"><span class="offer-sr">Was </span>$6.00</s>
+                    <strong class="offer-price-new"><span class="offer-sr">, now </span>$4.80</strong>
+                    <span class="offer-badge">20% off</span>
+                  </p>
+                  <p class="offer-validity">Every day until 11 AM</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Multi-column offer cards with staggered reveal and 3D hover -->
+        <div id="offers-grid" class="offers-grid">
+          <div class="menu-card-stage offer-stage-delay-1">
+            <article class="offer-card offer-card-tilt">
+              <div class="menu-card-glare" aria-hidden="true"></div>
+              <div class="menu-card-photo-box">
+                <div class="menu-photo-reveal offer-photo-delay-1">
+                  <div class="menu-photo-scale offer-photo-delay-1">
+                    <img src="images/menu-desserts.jpg"
+                      alt="Vanilla glaze being spooned over a small cake on a wooden plate"
+                      loading="eager" decoding="async" class="menu-card-image">
+                  </div>
+                </div>
+                <div class="menu-card-photo-scrim" aria-hidden="true"></div>
+                <h2 class="menu-card-heading offer-card-heading">Sweet Pair</h2>
+              </div>
+              <div class="offer-card-body">
+                <ul class="menu-items-list offer-includes">
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Sea Salt Latte</span>
+                  </li>
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Cheesecake</span>
+                  </li>
+                </ul>
+                <div class="offer-price-block offer-rise">
+                  <p class="offer-price-row">
+                    <s class="offer-price-old"><span class="offer-sr">Was </span>$7.75</s>
+                    <strong class="offer-price-new"><span class="offer-sr">, now </span>$6.20</strong>
+                    <span class="offer-badge">20% off</span>
+                  </p>
+                  <p class="offer-validity">All day, every day</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="menu-card-stage offer-stage-delay-2">
+            <article class="offer-card offer-card-tilt">
+              <div class="menu-card-glare" aria-hidden="true"></div>
+              <div class="menu-card-photo-box">
+                <div class="menu-photo-reveal offer-photo-delay-2">
+                  <div class="menu-photo-scale offer-photo-delay-2">
+                    <img src="images/menu-bites.jpg"
+                      alt="Golden waffles with butter and berries beside a cup of coffee, toasted bites, nuts and cheese on dark slate"
+                      loading="eager" decoding="async" class="menu-card-image">
+                  </div>
+                </div>
+                <div class="menu-card-photo-scrim" aria-hidden="true"></div>
+                <h2 class="menu-card-heading offer-card-heading">Snack Break</h2>
+              </div>
+              <div class="offer-card-body">
+                <ul class="menu-items-list offer-includes">
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Iced Vanilla Latte</span>
+                  </li>
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Cheesy Fries</span>
+                  </li>
+                </ul>
+                <div class="offer-price-block offer-rise">
+                  <p class="offer-price-row">
+                    <s class="offer-price-old"><span class="offer-sr">Was </span>$7.00</s>
+                    <strong class="offer-price-new"><span class="offer-sr">, now </span>$5.50</strong>
+                    <span class="offer-badge">Save $1.50</span>
+                  </p>
+                  <p class="offer-validity">Sun to Thu, 3 to 6 PM</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="menu-card-stage offer-stage-delay-3">
+            <article class="offer-card offer-card-tilt">
+              <div class="menu-card-glare" aria-hidden="true"></div>
+              <div class="menu-card-photo-box">
+                <div class="menu-photo-reveal offer-photo-delay-3">
+                  <div class="menu-photo-scale offer-photo-delay-3">
+                    <img src="images/about-2.jpg"
+                      alt="Round tables and cane chairs along softly lit arched alcoves inside the cafe"
+                      loading="eager" decoding="async" class="menu-card-image" style="object-position: center 78%">
+                  </div>
+                </div>
+                <div class="menu-card-photo-scrim" aria-hidden="true"></div>
+                <h2 class="menu-card-heading offer-card-heading">Friends Table</h2>
+              </div>
+              <div class="offer-card-body">
+                <ul class="menu-items-list offer-includes">
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>2 Cold Brew</span>
+                  </li>
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Acoustic Waffles</span>
+                  </li>
+                  <li class="menu-item-li offer-include">
+                    <span class="menu-item-bullet" aria-hidden="true">•</span>
+                    <span>Brownie Bar</span>
+                  </li>
+                </ul>
+                <div class="offer-price-block offer-rise">
+                  <p class="offer-price-row">
+                    <s class="offer-price-old"><span class="offer-sr">Was </span>$15.00</s>
+                    <strong class="offer-price-new"><span class="offer-sr">, now </span>$12.00</strong>
+                    <span class="offer-badge">20% off</span>
+                  </p>
+                  <p class="offer-validity">Fri and Sat</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="offers-perks offer-rise">
+          <h2 class="offer-label">Everyday Perks</h2>
+          <ul id="offers-perks-list" class="offers-perk-list">
+            <li>
+              <span class="offers-perk-name">Happy Hour</span>
+              <p class="offers-perk-desc">Second coffee at half price, Sun to Thu, 3 to 6 PM.</p>
+            </li>
+            <li>
+              <span class="offers-perk-name">Student Discount</span>
+              <p class="offers-perk-desc">15% off with a valid student ID.</p>
+            </li>
+            <li>
+              <span class="offers-perk-name">Loyalty Cup</span>
+              <p class="offers-perk-desc">Every sixth coffee is on the house.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="offers-cta">
+        <div class="offers-wrap offers-cta-inner offer-rise">
+          <div>
+            <span class="offers-cta-name">Brew &amp; Bean</span>
+            <p class="offers-cta-note">Offers can’t be combined. Dine-in and takeaway.</p>
+          </div>
+          <a href="menu.html" class="menu-cta-btn" data-menu-link>
+            <span class="menu-cta-sheen" aria-hidden="true"></span>
+            <span class="menu-cta-arrow-slot">
+              <svg class="menu-cta-arrow menu-cta-arrow-out" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 12h15" />
+                <path d="M13 6l6 6-6 6" />
+              </svg>
+              <svg class="menu-cta-arrow menu-cta-arrow-in" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 12h15" />
+                <path d="M13 6l6 6-6 6" />
+              </svg>
+            </span>
+            <span class="menu-cta-label">Explore Menu</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Explore the BREW &amp; BEAN curated daily menu of coffee drinks, savory bites, snacks, and artisanal desserts.">
+  <title>Menu — BREW &amp; BEAN</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body class="is-menu-page">
+  <!-- Pure CSS checkbox toggle controls the mobile navigation drawer -->
+  <input type="checkbox" id="nav-toggle" class="nav-toggle-check" aria-label="Toggle navigation menu">
+
+  <header id="site-header" class="site-header is-ready">
+    <a href="index.html" class="brand-wordmark">Brew &amp; Bean</a>
+
+    <nav class="nav-desktop" aria-label="Primary Navigation">
+      <a href="index.html" class="nav-script-link" data-nav="Home" data-active="false">
+        <span>Home</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="about.html" class="nav-script-link" data-nav="About" data-active="false">
+        <span>About Us</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="menu.html" class="nav-script-link" data-nav="Menu" data-active="true" aria-current="page">
+        <span>Menu</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="offers.html" class="nav-script-link" data-nav="Offers" data-active="false">
+        <span>Offers</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+      <a href="contact.html" class="nav-script-link" data-nav="Contact" data-active="false">
+        <span>Contact</span>
+        <span class="nav-script-underline" aria-hidden="true">
+          <span class="nav-script-diamond"></span>
+        </span>
+      </a>
+    </nav>
+
+    <label for="nav-toggle" id="mobile-toggle-btn" class="mobile-toggle-btn" aria-label="Toggle navigation menu">
+      <svg id="icon-hamburger" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="4" y1="6" x2="20" y2="6"></line>
+        <line x1="4" y1="12" x2="20" y2="12"></line>
+        <line x1="4" y1="18" x2="20" y2="18"></line>
+      </svg>
+      <svg id="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </label>
+  </header>
+
+  <nav id="nav-mobile" class="nav-mobile" aria-label="Mobile Navigation">
+    <a href="index.html" class="nav-script-link" data-nav="Home" data-active="false">
+      <span>Home</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="about.html" class="nav-script-link" data-nav="About" data-active="false">
+      <span>About Us</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="menu.html" class="nav-script-link" data-nav="Menu" data-active="true" aria-current="page">
+      <span>Menu</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="offers.html" class="nav-script-link" data-nav="Offers" data-active="false">
+      <span>Offers</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+    <a href="contact.html" class="nav-script-link" data-nav="Contact" data-active="false">
+      <span>Contact</span>
+      <span class="nav-script-underline" aria-hidden="true"></span>
+    </a>
+  </nav>
+
+  <main>
+    <section id="menu-section" class="menu-section is-entered" aria-label="BREW &amp; BEAN Everyday Hits Menu">
+      <div class="menu-top-glow" aria-hidden="true"></div>
+
+      <div class="menu-container">
+        <div class="menu-header">
+          <h1 class="menu-title">
+            <span class="menu-title-drop menu-title-everyday">Everyday</span>
+            <span class="menu-title-drop menu-title-hits">Hits</span>
+          </h1>
+          <p class="menu-subtitle">Brew &amp; Bean · Curated Daily Menu</p>
+          <div class="menu-title-rule" aria-hidden="true"></div>
+        </div>
+
+        <!-- Three-column responsive grid with staggered CSS card entrance delays -->
+        <div id="menu-grid" class="menu-grid">
+          <div class="menu-card-stage menu-stage-delay-1">
+            <!-- 3D perspective card tilts and lifts smoothly on hover -->
+            <article class="menu-card-3d">
+              <div class="menu-card-glare" aria-hidden="true"></div>
+              <div class="menu-card-photo-box">
+                <!-- Clip-path curtain animation reveals card photo from bottom up -->
+                <div class="menu-photo-reveal menu-photo-delay-1">
+                  <div class="menu-photo-scale menu-photo-delay-1">
+                    <img src="images/menu-coffee.jpg"
+                      alt="Barista pouring silky steamed milk latte art into a ceramic cup"
+                      loading="eager" class="menu-card-image">
+                  </div>
+                </div>
+                <div class="menu-card-photo-scrim" aria-hidden="true"></div>
+                <h2 class="menu-card-heading">
+                  <span>COFFEE &amp;</span>
+                  <span>DRINKS</span>
+                </h2>
+              </div>
+              <div class="menu-card-body">
+                <ul class="menu-items-list">
+                  <li class="menu-item-li menu-item-d1">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Brew Classic <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.00</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d2">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Sea Salt Latte <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.50</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d3">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Iced Vanilla Latte <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.25</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d4">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Mocha Rush <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.75</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d5">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Cold Brew <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$4.00</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="menu-card-stage menu-stage-delay-2">
+            <article class="menu-card-3d">
+              <div class="menu-card-glare" aria-hidden="true"></div>
+              <div class="menu-card-photo-box">
+                <div class="menu-photo-reveal menu-photo-delay-2">
+                  <div class="menu-photo-scale menu-photo-delay-2">
+                    <img src="images/menu-bites.jpg"
+                      alt="Artisanal cafe bites, golden waffles, nuts, cheese, and honey on dark slate"
+                      loading="eager" class="menu-card-image">
+                  </div>
+                </div>
+                <div class="menu-card-photo-scrim" aria-hidden="true"></div>
+                <h2 class="menu-card-heading">
+                  <span>BITES &amp;</span>
+                  <span>SNACKS</span>
+                </h2>
+              </div>
+              <div class="menu-card-body">
+                <ul class="menu-items-list">
+                  <li class="menu-item-li menu-item-d1">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Jam Sandwich <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$5.00</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d2">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Acoustic Waffles <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$4.50</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d3">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Cheesy Fries <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.75</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d4">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Spicy Fries <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$4.00</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d5">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Brownie Bar <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$2.50</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="menu-card-stage menu-stage-delay-3">
+            <article class="menu-card-3d">
+              <div class="menu-card-glare" aria-hidden="true"></div>
+              <div class="menu-card-photo-box">
+                <div class="menu-photo-reveal menu-photo-delay-3">
+                  <div class="menu-photo-scale menu-photo-delay-3">
+                    <img src="images/menu-desserts.jpg"
+                      alt="Vanilla glaze drizzling from a spoon over a small artisanal cake on a wooden plate"
+                      loading="eager" class="menu-card-image">
+                  </div>
+                </div>
+                <div class="menu-card-photo-scrim" aria-hidden="true"></div>
+                <h2 class="menu-card-heading">
+                  <span>DESSERTS</span>
+                </h2>
+              </div>
+              <div class="menu-card-body">
+                <ul class="menu-items-list">
+                  <li class="menu-item-li menu-item-d1">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Cinna Roll <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.00</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d2">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Choco Cake <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$4.00</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d3">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Lemon Tart <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.25</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d4">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Cheesecake <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$4.25</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                  <li class="menu-item-li menu-item-d5">
+                    <div class="menu-item-btn">
+                      <span class="menu-item-left">
+                        <span class="menu-item-bullet" aria-hidden="true">•</span>
+                        <span>Mocha Mousse <span class="menu-item-dash" aria-hidden="true">—</span> <strong class="menu-item-price">$3.75</strong></span>
+                      </span>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+
+</html>
